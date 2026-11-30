@@ -2,7 +2,7 @@ name: netstock
 
 services:
   db:
-    image: postgres:16.15-alpine3.24
+    image: postgres:16.16-alpine3.24
     restart: unless-stopped
     environment:
       POSTGRES_DB: ${POSTGRES_DB:-netstock}
